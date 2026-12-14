@@ -1,5 +1,5 @@
 # CheckNumber Phone Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber Phone Number Checker API processes uploaded files asynchronously. This guide covers Validity Checker, Activity Checker, High-Value Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [phoneCheck](https://docs.checknumber.ai/phone-number-validation)

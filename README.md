@@ -1,6 +1,6 @@
 # Phone Number Checker API — official examples | CheckNumber
 
-This repository documents the CheckNumber Phone Number Checker API integration contract using facts from the expansion manifest.
+The CheckNumber Phone Number Checker API processes uploaded files asynchronously. This guide covers Validity Checker, Activity Checker, High-Value Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 - Product page: https://checknumber.ai/products/number-checker
 - API base URL: `https://api.checknumber.ai`
